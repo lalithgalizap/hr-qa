@@ -1,0 +1,315 @@
+TECHSTART SOLUTIONS PERFORMANCE MANAGEMENT POLICY
+
+Effective Date: January 1, 2024
+Policy Number: HR-008
+Last Updated: January 1, 2024
+
+===========================================
+PERFORMANCE REVIEW SYSTEM
+===========================================
+
+REVIEW SCHEDULE:
+Annual Reviews: January (all employees)
+Mid-year Check-ins: July (all employees)
+New Hire Reviews: 30, 60, 90 days
+Probationary Reviews: 90-day comprehensive evaluation
+Project-based Reviews: Upon major project completion
+
+PERFORMANCE RATING SCALE:
+5 - Exceeds Expectations: Exceptional performance, top 10% of employees
+4 - Meets Expectations Plus: Strong performance, exceeds most goals
+3 - Meets Expectations: Satisfactory performance, meets all core requirements
+2 - Below Expectations: Performance improvement needed, some goals not met
+1 - Unsatisfactory: Significant improvement required, may lead to termination
+
+REVIEW COMPONENTS:
+Goal Achievement: 40% weight
+Core Competencies: 30% weight
+Leadership/Collaboration: 20% weight
+Professional Development: 10% weight
+
+GOAL SETTING FRAMEWORK:
+SMART Goals: Specific, Measurable, Achievable, Relevant, Time-bound
+Quarterly Objectives: 3-5 goals per quarter
+Annual Goals: 8-12 major objectives
+Career Development Goals: 2-3 growth-focused objectives
+Team Goals: Department and company-wide objectives
+
+===========================================
+PERFORMANCE IMPROVEMENT PROCESS
+===========================================
+
+PERFORMANCE IMPROVEMENT PLAN (PIP):
+Trigger: Rating of 2 (Below Expectations) or consistent performance issues
+Duration: 90 days with 30-day check-ins
+Documentation: Specific performance gaps and improvement targets
+Support: Additional training, mentoring, resources provided
+Outcome: Successful completion, extension, or termination
+
+PIP DEVELOPMENT:
+Manager Assessment: Identify specific performance deficiencies
+Goal Setting: Clear, measurable improvement objectives
+Timeline: Specific deadlines for improvement milestones
+Resources: Training, coaching, tools needed for success
+Monitoring: Weekly one-on-ones, documented progress tracking
+
+PIP MONITORING:
+30-day Review: Progress assessment, adjustments if needed
+60-day Review: Continued progress evaluation
+90-day Final Review: Determination of plan success
+Extension: Additional 30-60 days if significant progress shown
+Termination: If insufficient improvement demonstrated
+
+CORRECTIVE ACTION LEVELS:
+Verbal Warning: First instance of performance issues
+Written Warning: Continued or serious performance problems
+Final Written Warning: Last opportunity before termination
+Termination: Failure to improve or serious misconduct
+
+===========================================
+CAREER DEVELOPMENT PLANNING
+===========================================
+
+INDIVIDUAL DEVELOPMENT PLANS (IDPs):
+Required: All employees create annual IDPs
+Components: Skills assessment, career goals, development activities
+Review: Quarterly progress discussions with manager
+Update: Annual revision based on performance and goals
+Support: $2,000 annual development budget per employee
+
+CAREER PATHWAYS:
+Technical Track: Individual contributor progression
+Management Track: Leadership and team management roles
+Hybrid Track: Technical leadership with management responsibilities
+Lateral Movement: Cross-functional experience opportunities
+
+PROMOTION CRITERIA:
+Time in Role: Minimum 12 months in current position
+Performance: Meets or exceeds expectations for 2+ review cycles
+Skills: Demonstrates competencies for target role
+Leadership: Shows leadership potential and initiative
+Availability: Open position or created opportunity
+
+SUCCESSION PLANNING:
+Key Positions: Identified critical roles for company success
+Talent Pipeline: High-potential employees identified for advancement
+Development Plans: Targeted development for succession candidates
+Cross-training: Exposure to different departments and functions
+Leadership Development: Formal program for high-potential employees
+
+===========================================
+COMPETENCY FRAMEWORK
+===========================================
+
+CORE COMPETENCIES (All Employees):
+Communication: Clear, professional, timely communication
+Collaboration: Effective teamwork and partnership
+Problem Solving: Analytical thinking and creative solutions
+Adaptability: Flexibility and resilience in changing environment
+Customer Focus: Understanding and meeting customer needs
+Quality: Attention to detail and commitment to excellence
+
+TECHNICAL COMPETENCIES (Role-Specific):
+Software Development: Programming languages, frameworks, best practices
+Project Management: Planning, execution, risk management, delivery
+Design: User experience, visual design, prototyping
+Quality Assurance: Testing methodologies, automation, bug tracking
+DevOps: Infrastructure, deployment, monitoring, security
+Business Analysis: Requirements gathering, process improvement
+
+LEADERSHIP COMPETENCIES (Managers):
+Team Leadership: Inspiring and motivating team members
+Strategic Thinking: Long-term planning and vision
+Decision Making: Sound judgment and timely decisions
+Coaching: Developing and mentoring team members
+Change Management: Leading organizational change initiatives
+Results Orientation: Driving performance and accountability
+
+COMPETENCY ASSESSMENT:
+Self-Assessment: Employee evaluates own competency levels
+Manager Assessment: Direct supervisor evaluation
+360-Degree Feedback: Input from peers, direct reports, customers
+Skills Gap Analysis: Identification of development needs
+Development Planning: Targeted improvement activities
+
+===========================================
+RECOGNITION & REWARDS
+===========================================
+
+EMPLOYEE RECOGNITION PROGRAMS:
+Employee of the Month: Monthly recognition with $500 bonus
+Quarterly Awards: Outstanding achievement recognition
+Annual Excellence Awards: Top performers in each category
+Peer Recognition: Spot bonuses for exceptional collaboration
+Innovation Awards: Recognition for creative solutions and improvements
+
+MERIT INCREASE GUIDELINES:
+Rating 5 (Exceeds): 6-8% salary increase
+Rating 4 (Meets Plus): 4-6% salary increase
+Rating 3 (Meets): 2-4% salary increase
+Rating 2 (Below): 0-2% salary increase (improvement required)
+Rating 1 (Unsatisfactory): No increase, PIP required
+
+BONUS STRUCTURE:
+Annual Performance Bonus: 0-15% of salary based on individual and company performance
+Project Completion Bonus: $1,000-$5,000 for successful major project delivery
+Retention Bonus: Offered to key employees during critical periods
+Referral Bonus: $2,000 for successful employee referrals
+Patent/Innovation Bonus: $5,000 for approved patents or significant innovations
+
+PROMOTION INCREASES:
+Internal Promotion: 8-15% salary increase typical
+Level Advancement: 10-20% increase for significant role expansion
+Leadership Promotion: 15-25% increase for management roles
+Market Adjustment: Additional adjustment if below market rate
+
+===========================================
+FEEDBACK & COACHING
+===========================================
+
+CONTINUOUS FEEDBACK:
+Weekly One-on-Ones: Regular manager-employee discussions
+Real-time Feedback: Immediate feedback on performance and behavior
+Project Retrospectives: Learning sessions after project completion
+Peer Feedback: Regular input from colleagues and team members
+Customer Feedback: Input from internal and external customers
+
+COACHING APPROACH:
+Growth Mindset: Focus on development and learning opportunities
+Strengths-based: Leverage individual strengths and talents
+Goal-oriented: Align coaching with performance and career goals
+Action-focused: Specific, actionable improvement recommendations
+Support-driven: Provide resources and remove barriers to success
+
+FEEDBACK DELIVERY:
+Timely: Provide feedback close to observed behavior
+Specific: Clear examples and observable behaviors
+Balanced: Include both positive recognition and improvement areas
+Actionable: Suggestions for improvement and development
+Follow-up: Check progress and provide ongoing support
+
+MENTORSHIP PROGRAM:
+Voluntary Participation: Open to all employees
+Mentor Training: Formal training for mentor role
+Matching Process: Based on goals, experience, and compatibility
+Duration: 6-12 month mentoring relationships
+Support: Resources and guidance for mentoring pairs
+
+===========================================
+PERFORMANCE DOCUMENTATION
+===========================================
+
+DOCUMENTATION REQUIREMENTS:
+Performance Reviews: Formal annual and mid-year reviews
+Goal Tracking: Quarterly goal progress documentation
+Feedback Records: Significant feedback conversations documented
+Training Records: Professional development activities tracked
+Recognition: Awards and achievements documented
+
+PERFORMANCE FILES:
+Location: Secure HR information system
+Access: Employee, manager, HR team
+Retention: 7 years after employment termination
+Confidentiality: Protected and secure information
+Review Rights: Employee may review own performance file
+
+LEGAL COMPLIANCE:
+Equal Opportunity: Performance evaluations free from bias
+Documentation: Thorough records for employment decisions
+Consistency: Fair and consistent application of policies
+Privacy: Confidential handling of performance information
+Accommodation: Reasonable accommodations for disabilities
+
+PERFORMANCE METRICS:
+Individual KPIs: Role-specific key performance indicators
+Team Metrics: Department and project-based measurements
+Company Goals: Alignment with organizational objectives
+Quality Measures: Error rates, customer satisfaction, efficiency
+Development Metrics: Training completion, skill advancement
+
+===========================================
+MANAGER RESPONSIBILITIES
+===========================================
+
+PERFORMANCE MANAGEMENT DUTIES:
+Goal Setting: Collaborate with employees on SMART goals
+Regular Check-ins: Weekly one-on-ones and feedback sessions
+Performance Monitoring: Track progress and provide support
+Documentation: Maintain accurate performance records
+Development Planning: Support employee growth and advancement
+
+MANAGER TRAINING:
+Performance Management Training: Required for all managers
+Coaching Skills: Development of coaching and feedback abilities
+Legal Compliance: Understanding of employment law requirements
+Bias Training: Unconscious bias and fair evaluation practices
+Difficult Conversations: Skills for addressing performance issues
+
+CALIBRATION PROCESS:
+Peer Review: Manager discussions on performance ratings
+Consistency Check: Ensure fair and consistent evaluations
+Rating Distribution: Appropriate spread of performance ratings
+Best Practices: Share effective performance management techniques
+Continuous Improvement: Regular process refinement
+
+ESCALATION PROCEDURES:
+HR Consultation: When to involve HR in performance issues
+Legal Review: Situations requiring legal guidance
+Senior Management: Escalation for significant performance problems
+Employee Relations: Complex interpersonal issues
+Documentation Review: HR review of performance documentation
+
+===========================================
+EMPLOYEE RIGHTS & RESPONSIBILITIES
+===========================================
+
+EMPLOYEE RIGHTS:
+Fair Evaluation: Objective and unbiased performance assessment
+Clear Expectations: Understanding of job requirements and goals
+Regular Feedback: Timely and constructive performance feedback
+Development Support: Access to training and growth opportunities
+Appeal Process: Right to appeal performance decisions
+
+EMPLOYEE RESPONSIBILITIES:
+Goal Achievement: Work toward established performance objectives
+Professional Development: Actively participate in growth activities
+Feedback Acceptance: Receive and act on constructive feedback
+Communication: Proactively communicate challenges and needs
+Continuous Improvement: Seek opportunities for skill enhancement
+
+APPEAL PROCESS:
+Step 1: Discuss concerns with direct manager
+Step 2: Escalate to HR if unresolved
+Step 3: Senior management review if needed
+Step 4: External mediation if available
+Timeline: 30 days to initiate appeal process
+
+PERFORMANCE SUPPORT RESOURCES:
+Employee Assistance Program: Confidential counseling and support
+Training Library: Online and in-person development resources
+Mentorship Program: Peer and senior employee guidance
+Professional Development: Conference and certification opportunities
+Internal Resources: Subject matter experts and knowledge sharing
+
+===========================================
+CONTACT INFORMATION
+===========================================
+
+HR Director: Lisa Rodriguez
+Email: hr@techstart.com
+Phone: (512) 555-0123
+Office: Building A, Room 105
+
+Performance Management Specialist: Maria Santos
+Email: performance@techstart.com
+Phone: (512) 555-0125
+
+Employee Development Coordinator: James Wilson
+Email: development@techstart.com
+Phone: (512) 555-0127
+
+CEO: Sarah Johnson
+Email: sarah.johnson@techstart.com
+Phone: (512) 555-0100
+
+This policy supports our commitment to employee development, fair performance evaluation, and organizational success. Regular policy reviews ensure continued effectiveness and legal compliance.

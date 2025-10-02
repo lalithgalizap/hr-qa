@@ -1,0 +1,196 @@
+TECHSTART SOLUTIONS - FREQUENTLY ASKED QUESTIONS (FAQs)
+Last Updated: January 1, 2024
+
+===========================================
+GENERAL EMPLOYMENT QUESTIONS
+===========================================
+
+Q: How do I request time off?
+A: Submit requests through BambooHR at least 2 weeks in advance for 3+ consecutive days, or 48 hours for single days. Your manager must approve all requests. During blackout periods (end of quarter, major deadlines), time off may be restricted.
+
+Q: What is the dress code?
+A: Business casual for office days, business professional for client meetings, and casual Fridays allow jeans and polo shirts. For remote work, maintain professional appearance for video calls. Avoid offensive graphics, excessive jewelry, or strong fragrances.
+
+Q: Can I work remotely?
+A: Yes, after completing your 90-day probation period. You need a dedicated workspace and reliable internet. Company provides laptop, monitor, keyboard, and mouse. You must be available during core hours (10 AM - 3 PM your time zone).
+
+Q: How do I get my pay stubs?
+A: Access your pay stubs through the ADP portal. We pay bi-weekly every other Friday via direct deposit. Contact payroll@techstart.com if you need assistance accessing your account.
+
+Q: When am I eligible for benefits?
+A: Health insurance begins the first day of the month after 30 days of employment. 401(k) eligibility starts after 6 months. All other benefits begin after successful completion of your 90-day probation period.
+
+===========================================
+TIME OFF & LEAVE
+===========================================
+
+Q: How much vacation time do I get?
+A: Years 0-2: 15 days annually; Years 3-5: 20 days annually; Years 6+: 25 days annually. Vacation accrues monthly and you can bank up to 1.5x your annual allocation. Excess days are forfeited December 31.
+
+Q: What holidays does the company observe?
+A: We observe 12 paid holidays: New Year's Day, MLK Day, Presidents' Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Day after Thanksgiving, Christmas Eve, Christmas Day, New Year's Eve, plus 1 floating holiday of your choice.
+
+Q: How does sick leave work?
+A: You accrue 1 sick day per month (12 days annually) with a maximum bank of 60 days. Use for personal illness, family care, or medical appointments. Doctor's note required for 3+ consecutive days. Sick leave is not paid out upon termination.
+
+Q: What is parental leave policy?
+A: Maternity: 8 weeks paid + 4 weeks unpaid; Paternity: 4 weeks paid + 8 weeks unpaid; Adoption: 6 weeks paid + 6 weeks unpaid. You must use accrued PTO first. FMLA may provide additional unpaid time.
+
+Q: Can I take time off for bereavement?
+A: Yes. Immediate family: 5 paid days; Extended family: 3 paid days; Close friends: 1 paid day. Additional unpaid time is available if needed. Provide documentation when possible.
+
+Q: What if I'm called for jury duty?
+A: You receive paid time off for jury service. Provide court documentation and return to work if dismissed early. Contact HR immediately upon receiving jury summons.
+
+===========================================
+BENEFITS & COMPENSATION
+===========================================
+
+Q: How much does health insurance cost?
+A: Company pays 85% of employee premiums and 70% of family premiums. Deductible is $1,500 individual / $3,000 family. Coverage is through Blue Cross Blue Shield and begins the first of the month after 30 days employment.
+
+Q: How does the 401(k) work?
+A: After 6 months, you're eligible for our 401(k) through Fidelity. Company matches 50% of your contributions up to 6% of salary. Auto-enrollment is at 3%. Employee contributions vest immediately; company match has 3-year cliff vesting.
+
+Q: Do you offer dental and vision?
+A: Yes. Dental through Delta Dental (company pays 80%) and Vision through VSP (company pays 75%). Coverage begins with your health insurance.
+
+Q: What professional development is available?
+A: Each employee gets $2,000 annually for training. You can attend 1 major conference per year, get 100% certification reimbursement upon completion, and participate in monthly lunch-and-learn sessions.
+
+Q: How do salary reviews work?
+A: Annual reviews occur in January with merit increases typically ranging 3-8% based on performance. Mid-year check-ins happen in July. New hires have reviews at 30, 60, and 90 days.
+
+Q: What about overtime pay?
+A: Non-exempt employees receive 1.5x rate for hours over 40/week. Overtime must be pre-approved. Exempt employees don't receive overtime pay but can earn comp time at 1:1 ratio with manager approval.
+
+===========================================
+WORKPLACE POLICIES
+===========================================
+
+Q: What is the attendance policy?
+A: Core hours are 10 AM - 3 PM in your time zone with flexible start times 7 AM - 10 AM. Three tardiness instances result in verbal warning. Excessive absences are subject to disciplinary action.
+
+Q: Can I use social media at work?
+A: Limited personal use during breaks is acceptable. Don't share confidential information or represent company views on personal accounts. Professional behavior expected. Only marketing team manages company social media.
+
+Q: What's the policy on personal phone calls?
+A: Brief personal calls during breaks are acceptable. Extended personal calls should be taken during lunch or after hours. Emergency calls are always permitted.
+
+Q: Can I eat at my desk?
+A: Yes, but be considerate of others. Clean up after yourself and avoid strong-smelling foods. Break rooms are available for meals. No alcohol on premises except at approved company events.
+
+Q: What about personal visitors?
+A: Notify reception and your manager in advance. Visitors must sign in and be escorted. Brief visits during lunch are acceptable. Extended visits require manager approval.
+
+===========================================
+PERFORMANCE & DEVELOPMENT
+===========================================
+
+Q: How are performance reviews conducted?
+A: Annual reviews in January, mid-year check-ins in July. Reviews include goal assessment, 360-degree feedback for senior roles, and development planning. Ratings range from 1 (Unsatisfactory) to 5 (Exceeds Expectations).
+
+Q: How do I get promoted?
+A: Requirements include minimum 12 months in current role, meets/exceeds performance expectations, demonstrates leadership potential, completes required training, and position availability.
+
+Q: What training is required?
+A: New hire orientation (40 hours first month), annual compliance training (harassment, data security), role-specific training as determined by manager, and certification maintenance.
+
+Q: Is there a mentorship program?
+A: Yes, voluntary participation available. We also offer cross-training opportunities quarterly, leadership development for high performers, and Individual Development Plans (IDPs) for all employees.
+
+Q: How do I request additional training?
+A: Discuss with your manager during performance reviews or submit request through HR. Use your $2,000 annual development budget. Priority given to job-relevant training and certifications.
+
+===========================================
+TECHNOLOGY & SECURITY
+===========================================
+
+Q: What equipment will I receive?
+A: All employees receive laptop, monitor, keyboard, and mouse. Client-facing roles get company phones. Remote workers receive full home office setup. IT handles all equipment setup and maintenance.
+
+Q: Can I install software on my work computer?
+A: Only approved software may be installed. Submit requests through IT department. Software piracy is strictly prohibited. Regular updates are required for security.
+
+Q: What's the password policy?
+A: Passwords must be 8+ characters with mixed case, numbers, and symbols. Two-factor authentication required for all systems. Change passwords every 90 days. Don't share passwords or write them down.
+
+Q: Can I use my personal device for work?
+A: Yes, with BYOD agreement and security app installation. Company reserves right to remote wipe if device is lost/stolen. Don't store company data on personal devices.
+
+Q: How do I report a security incident?
+A: Report immediately to IT (it@techstart.com) or call emergency line (512) 555-0199. Include details about what happened, when, and any potential data exposure.
+
+===========================================
+COMPLAINTS & GRIEVANCES
+===========================================
+
+Q: How do I file a complaint about my manager?
+A: Start with informal discussion if comfortable. If unresolved, contact HR Director Lisa Rodriguez (hr@techstart.com). For formal grievance, submit written complaint within 30 days. Anonymous hotline available: 1-800-ETHICS-1.
+
+Q: What if I'm experiencing harassment?
+A: Report immediately to HR, your manager (if appropriate), or anonymous hotline. Company has zero tolerance for harassment. All complaints investigated within 15 business days. Retaliation is prohibited.
+
+Q: Can I remain anonymous when reporting?
+A: Yes, use anonymous hotline (1-800-ETHICS-1) or online portal (ethics.techstart.com). However, anonymous reports may limit investigation scope. Company protects confidentiality to maximum extent possible.
+
+Q: What if I disagree with my performance review?
+A: Discuss concerns with your manager first. If unresolved, contact HR within 10 days of review. You can submit written response to be included in your personnel file. Appeal process available through HR.
+
+Q: How do I report discrimination?
+A: Contact HR immediately. Discrimination based on protected characteristics is strictly prohibited. External resources include EEOC (1-800-669-4000) and Texas Workforce Commission (1-800-939-6631).
+
+===========================================
+SEPARATION & TERMINATION
+===========================================
+
+Q: How much notice should I give if I resign?
+A: Two weeks notice is standard and professional. Senior positions should provide 4 weeks notice when possible. Submit resignation letter to your manager and HR. Exit interview will be scheduled.
+
+Q: What happens to my benefits when I leave?
+A: Health insurance continues through month of termination. COBRA available for continued coverage. 401(k) account remains yours. Unused vacation paid out; sick leave is forfeited.
+
+Q: Will I get a reference?
+A: Company provides employment verification (dates, title, salary) only. Manager references are at individual discretion. HR can provide neutral reference confirming employment details.
+
+Q: What about my final paycheck?
+A: Final pay includes salary through last day worked plus unused vacation payout. Issued on next regular payday or within 6 days, whichever is later. Direct deposit continues unless requested otherwise.
+
+Q: Do I need to return company property?
+A: Yes, all company equipment, access cards, keys, and confidential materials must be returned by last day of work. IT will coordinate equipment return. Failure to return property may result in paycheck deduction.
+
+===========================================
+EMERGENCY CONTACTS & RESOURCES
+===========================================
+
+HR Director: Lisa Rodriguez
+Email: hr@techstart.com
+Phone: (512) 555-0123
+Office: Building A, Room 105
+
+CEO: Sarah Johnson
+Email: sarah.johnson@techstart.com
+Phone: (512) 555-0100
+
+Anonymous Ethics Hotline: 1-800-ETHICS-1
+Online Portal: ethics.techstart.com
+
+IT Support: it@techstart.com
+Emergency IT: (512) 555-0199
+
+Payroll Questions: payroll@techstart.com
+Benefits Questions: benefits@techstart.com
+
+Employee Assistance Program: 1-800-EAP-HELP
+Available 24/7 for confidential counseling and support
+
+External Resources:
+- EEOC: 1-800-669-4000
+- Texas Workforce Commission: 1-800-939-6631
+- OSHA: 1-800-321-OSHA
+- Department of Labor: 1-866-4-USWAGE
+
+For medical emergencies, call 911
+For workplace emergencies, call (512) 555-0911
+
+This FAQ is updated regularly. Check the company intranet for the latest version. Submit additional questions to hr@techstart.com.

@@ -1,0 +1,6 @@
+langchain
+python-dotenv
+scikit-learn
+ollama
+requests
+streamlit

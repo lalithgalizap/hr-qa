@@ -1,0 +1,463 @@
+TECHSTART SOLUTIONS EMPLOYEE HANDBOOK
+Effective Date: January 1, 2024
+Last Updated: January 1, 2024
+
+===========================================
+TABLE OF CONTENTS
+===========================================
+1. Welcome & Company Overview
+2. Employment Basics
+3. Compensation & Benefits
+4. Time Off & Leave Policies
+5. Workplace Policies & Procedures
+6. Performance & Development
+7. Code of Conduct
+8. Health & Safety
+9. Technology & Security
+10. Grievance & Complaint Procedures
+
+===========================================
+1. WELCOME & COMPANY OVERVIEW
+===========================================
+
+Welcome to TechStart Solutions!
+
+We are a 45-employee technology consulting company founded in 2018, specializing in web development, mobile apps, and digital transformation for small to medium businesses. Our headquarters is located in Austin, Texas, with remote employees across the United States.
+
+MISSION: To help businesses thrive through innovative technology solutions.
+VALUES: Innovation, Integrity, Collaboration, Customer Success, Work-Life Balance
+
+LEADERSHIP TEAM:
+- CEO: Sarah Johnson (sarah.johnson@techstart.com)
+- CTO: Michael Chen (michael.chen@techstart.com)
+- HR Director: Lisa Rodriguez (hr@techstart.com)
+- Operations Manager: David Kim (operations@techstart.com)
+
+===========================================
+2. EMPLOYMENT BASICS
+===========================================
+
+EMPLOYMENT CLASSIFICATION:
+- Full-time: 40 hours per week, eligible for all benefits
+- Part-time: 20-39 hours per week, prorated benefits
+- Contract: Project-based, no benefits
+- Intern: Temporary, limited benefits
+
+WORK SCHEDULE:
+- Core Hours: 10 AM - 3 PM (all time zones)
+- Flexible start times: 7 AM - 10 AM
+- Standard workweek: Monday - Friday
+- Remote work: Available for all positions after 90-day probation
+
+PROBATIONARY PERIOD:
+- Duration: 90 days for all new hires
+- Performance review at 60 and 90 days
+- Benefits begin after successful completion
+- Employment may be terminated without cause during probation
+
+ONBOARDING PROCESS:
+Day 1: IT setup, handbook review, direct supervisor meeting
+Week 1: Department introductions, initial training modules
+Month 1: Check-in with HR, goal setting with manager
+Month 3: Probationary review and feedback session
+
+===========================================
+3. COMPENSATION & BENEFITS
+===========================================
+
+PAYROLL:
+- Pay frequency: Bi-weekly (every other Friday)
+- Direct deposit required
+- Pay stubs available through ADP portal
+- Annual salary reviews in January
+- Merit increases based on performance (typically 3-8%)
+
+OVERTIME POLICY:
+- Non-exempt employees: 1.5x rate for hours over 40/week
+- Exempt employees: No overtime compensation
+- Overtime must be pre-approved by direct supervisor
+- Comp time available for exempt employees (1:1 ratio)
+
+HEALTH INSURANCE:
+- Carrier: Blue Cross Blue Shield
+- Employee premium: Company pays 85%
+- Family premium: Company pays 70%
+- Deductible: $1,500 individual / $3,000 family
+- Coverage begins first of month after 30 days employment
+- Open enrollment: November 1-15 annually
+
+DENTAL & VISION:
+- Dental: Delta Dental, company pays 80% of premiums
+- Vision: VSP, company pays 75% of premiums
+- Coverage begins with health insurance
+
+RETIREMENT BENEFITS:
+- 401(k) plan through Fidelity
+- Eligibility: After 6 months of employment
+- Company match: 50% of contributions up to 6% of salary
+- Vesting: Immediate for employee contributions, 3-year cliff for company match
+- Auto-enrollment at 3% contribution rate
+
+LIFE INSURANCE:
+- Basic life: 1x annual salary, company-paid
+- Supplemental life: Up to 5x salary, employee-paid
+- AD&D coverage included
+
+DISABILITY INSURANCE:
+- Short-term: 60% of salary for up to 26 weeks
+- Long-term: 60% of salary after 26 weeks
+- Waiting period: 7 days for illness, 0 days for accident
+
+FLEXIBLE SPENDING ACCOUNTS:
+- Healthcare FSA: Up to $3,050 annually
+- Dependent Care FSA: Up to $5,000 annually
+- Grace period: 2.5 months into following year
+
+PROFESSIONAL DEVELOPMENT:
+- Annual training budget: $2,000 per employee
+- Conference attendance: 1 major conference per year
+- Certification reimbursement: 100% upon successful completion
+- Internal lunch-and-learn sessions monthly
+
+===========================================
+4. TIME OFF & LEAVE POLICIES
+===========================================
+
+VACATION TIME (PTO):
+Years 0-2: 15 days annually (accrued monthly)
+Years 3-5: 20 days annually
+Years 6+: 25 days annually
+Maximum accrual: 1.5x annual allocation
+Use-it-or-lose-it: Excess days forfeited December 31
+
+SICK LEAVE:
+- Accrual: 1 day per month (12 days annually)
+- Maximum bank: 60 days
+- Use for: Personal illness, family care, medical appointments
+- Doctor's note required for 3+ consecutive days
+- No payout upon termination
+
+PERSONAL DAYS:
+- Allocation: 3 days annually (non-accruing)
+- Use for: Personal business, mental health, emergencies
+- Must be scheduled 48 hours in advance (except emergencies)
+
+HOLIDAYS (12 paid days):
+- New Year's Day
+- Martin Luther King Jr. Day
+- Presidents' Day
+- Memorial Day
+- Independence Day
+- Labor Day
+- Thanksgiving Day
+- Day after Thanksgiving
+- Christmas Eve
+- Christmas Day
+- New Year's Eve
+- 1 Floating Holiday (employee choice)
+
+BEREAVEMENT LEAVE:
+- Immediate family: 5 paid days
+- Extended family: 3 paid days
+- Close friends: 1 paid day
+- Additional unpaid time available
+
+JURY DUTY:
+- Paid time off for jury service
+- Must provide court documentation
+- Return to work if dismissed early
+
+MILITARY LEAVE:
+- Unpaid leave for military service
+- Job protection per USERRA
+- Benefits continuation available
+
+FAMILY & MEDICAL LEAVE (FMLA):
+- Eligibility: 12+ months employment, 1,250+ hours worked
+- Duration: Up to 12 weeks unpaid
+- Reasons: Birth/adoption, serious health condition, family care
+- Benefits continuation during leave
+- Job restoration upon return
+
+PARENTAL LEAVE:
+- Maternity: 8 weeks paid + 4 weeks unpaid
+- Paternity: 4 weeks paid + 8 weeks unpaid
+- Adoption: 6 weeks paid + 6 weeks unpaid
+- Must use accrued PTO first
+
+TIME OFF REQUESTS:
+- Submit requests via BambooHR
+- 2 weeks notice for 3+ consecutive days
+- 48 hours notice for single days
+- Manager approval required
+- Blackout periods: End of quarter, major project deadlines
+
+===========================================
+5. WORKPLACE POLICIES & PROCEDURES
+===========================================
+
+ATTENDANCE & PUNCTUALITY:
+- Core hours: 10 AM - 3 PM in your time zone
+- Flexible start: 7 AM - 10 AM
+- Lunch break: 30-60 minutes (unpaid)
+- Tardiness: 3 instances = verbal warning
+- Excessive absences subject to disciplinary action
+
+DRESS CODE:
+- Business casual for office days
+- Client meetings: Business professional
+- Casual Fridays: Jeans and polo shirts acceptable
+- Remote work: Professional appearance for video calls
+- No offensive graphics, excessive jewelry, or strong fragrances
+
+REMOTE WORK POLICY:
+- Available after 90-day probation period
+- Home office requirements: Dedicated workspace, reliable internet
+- Equipment provided: Laptop, monitor, keyboard, mouse
+- Availability during core hours required
+- Monthly in-office days encouraged
+
+COMMUNICATION GUIDELINES:
+- Email: Response within 24 hours during business days
+- Slack: Primary internal communication tool
+- Video calls: Camera on for team meetings
+- Phone: Provided for client-facing roles
+- After-hours communication: Emergencies only
+
+SOCIAL MEDIA POLICY:
+- Personal accounts: Do not represent company views
+- No confidential information sharing
+- Professional behavior expected
+- Company social media: Marketing team only
+- LinkedIn: Encouraged for professional networking
+
+CONFIDENTIALITY & NON-DISCLOSURE:
+- Client information: Strictly confidential
+- Company data: Protected and secured
+- Non-disclosure agreement: Signed upon hire
+- Violations: Subject to immediate termination
+- Return of materials: Required upon separation
+
+===========================================
+6. PERFORMANCE & DEVELOPMENT
+===========================================
+
+PERFORMANCE REVIEWS:
+- Annual reviews: January of each year
+- Mid-year check-ins: July
+- New hire reviews: 30, 60, 90 days
+- Goal setting: SMART objectives quarterly
+- 360-degree feedback for senior roles
+
+PERFORMANCE RATINGS:
+- Exceeds Expectations (5): Top 10% performers
+- Meets Expectations Plus (4): Strong performers
+- Meets Expectations (3): Satisfactory performance
+- Below Expectations (2): Improvement needed
+- Unsatisfactory (1): Immediate action required
+
+CAREER DEVELOPMENT:
+- Individual Development Plans (IDPs) for all employees
+- Mentorship program: Voluntary participation
+- Cross-training opportunities: Quarterly rotations
+- Leadership development: Annual program for high performers
+- Succession planning: Identified for key positions
+
+TRAINING REQUIREMENTS:
+- New hire orientation: 40 hours over first month
+- Annual compliance training: Sexual harassment, data security
+- Role-specific training: As determined by manager
+- Professional development: $2,000 annual budget
+- Certification maintenance: Company-supported
+
+PROMOTION CRITERIA:
+- Minimum 12 months in current role
+- Meets or exceeds performance expectations
+- Demonstrates leadership potential
+- Completes required training/certifications
+- Open position availability
+
+===========================================
+7. CODE OF CONDUCT
+===========================================
+
+ANTI-DISCRIMINATION POLICY:
+TechStart Solutions prohibits discrimination based on:
+- Race, color, national origin, ancestry
+- Religion or religious beliefs
+- Sex, gender, gender identity, gender expression
+- Sexual orientation
+- Age (40 and over)
+- Disability (physical or mental)
+- Pregnancy, childbirth, or related conditions
+- Military or veteran status
+- Genetic information
+- Any other characteristic protected by law
+
+ANTI-HARASSMENT POLICY:
+Harassment includes but is not limited to:
+- Verbal: Slurs, jokes, comments, threats
+- Physical: Unwanted touching, blocking movement
+- Visual: Offensive images, cartoons, gestures
+- Sexual: Unwelcome advances, requests for favors
+- Cyber: Online harassment, inappropriate messages
+
+REPORTING PROCEDURES:
+1. Direct supervisor (if comfortable and appropriate)
+2. HR Director: Lisa Rodriguez (hr@techstart.com)
+3. Anonymous hotline: 1-800-ETHICS-1
+4. Online portal: ethics.techstart.com
+5. CEO: For issues involving HR or senior management
+
+INVESTIGATION PROCESS:
+- Complaint acknowledgment: Within 2 business days
+- Investigation begins: Within 5 business days
+- Interviews conducted: Complainant, witnesses, accused
+- Investigation completed: Within 15 business days
+- Written findings: Provided to complainant
+- Corrective action: As appropriate
+
+RETALIATION PROHIBITION:
+- No retaliation against good faith reporters
+- No retaliation against investigation participants
+- Retaliation is grounds for immediate termination
+- Report retaliation immediately to HR or CEO
+
+WORKPLACE VIOLENCE PREVENTION:
+- Zero tolerance for violence or threats
+- Includes verbal threats, intimidation, harassment
+- Weapons prohibited on company premises
+- Report concerns immediately to security or management
+- Employee Assistance Program available for support
+
+SUBSTANCE ABUSE POLICY:
+- Drug-free workplace required
+- Alcohol prohibited during work hours
+- Prescription medications: Use as directed
+- Testing: For cause, post-accident, random for safety-sensitive positions
+- Violations: Subject to immediate termination
+
+===========================================
+8. HEALTH & SAFETY
+===========================================
+
+WORKPLACE SAFETY:
+- Report all accidents/injuries immediately
+- First aid kits located in break rooms
+- Emergency procedures posted throughout office
+- Fire drills conducted quarterly
+- Safety training required for all employees
+
+ERGONOMICS:
+- Workstation assessments available
+- Ergonomic equipment provided as needed
+- Standing desk options available
+- Monitor positioning guidelines provided
+- Regular breaks encouraged
+
+WORKERS' COMPENSATION:
+- Coverage for work-related injuries/illnesses
+- Report injuries within 24 hours
+- Medical treatment pre-authorized
+- Return-to-work program available
+- Light duty assignments when possible
+
+EMERGENCY PROCEDURES:
+Fire: Evacuate immediately, meet at designated area
+Medical Emergency: Call 911, notify management
+Severe Weather: Move to interior rooms, away from windows
+Security Threat: Lock doors, call 911, remain calm
+Power Outage: Use emergency lighting, evacuate if necessary
+
+EMPLOYEE ASSISTANCE PROGRAM (EAP):
+- 24/7 confidential counseling services
+- Financial and legal consultation
+- Work-life balance resources
+- Stress management programs
+- Substance abuse support
+
+===========================================
+9. TECHNOLOGY & SECURITY
+===========================================
+
+ACCEPTABLE USE POLICY:
+- Company equipment for business purposes primarily
+- Limited personal use permitted during breaks
+- No illegal downloads or streaming
+- No accessing inappropriate content
+- Password protection required
+
+DATA SECURITY:
+- Confidential information must be protected
+- Use strong passwords (8+ characters, mixed case, numbers, symbols)
+- Two-factor authentication required for all systems
+- USB drives must be encrypted
+- Report security incidents immediately
+
+EMAIL & INTERNET:
+- Professional communication required
+- No spam or chain letters
+- Personal email limited during work hours
+- Internet monitoring may occur
+- Social media use restricted during work time
+
+MOBILE DEVICE POLICY:
+- Company phones: Business use primarily
+- Personal devices: May access company email with security app
+- BYOD agreement required for personal device use
+- Remote wipe capability for lost/stolen devices
+- No storing company data on personal devices
+
+SOFTWARE & LICENSING:
+- Only approved software may be installed
+- Software piracy strictly prohibited
+- License compliance monitored
+- Request new software through IT department
+- Regular software updates required
+
+===========================================
+10. GRIEVANCE & COMPLAINT PROCEDURES
+===========================================
+
+INFORMAL RESOLUTION:
+Step 1: Discuss issue with direct supervisor
+Step 2: If unresolved, contact HR Director
+Step 3: Mediation services available through EAP
+
+FORMAL GRIEVANCE PROCESS:
+Step 1: Submit written grievance to HR within 30 days of incident
+Include: Date, time, location, witnesses, detailed description
+Step 2: HR investigation within 10 business days
+Step 3: Written response provided within 5 business days of investigation completion
+Step 4: Appeal to CEO within 10 days if unsatisfied
+Step 5: CEO decision is final
+
+OPEN DOOR POLICY:
+- All employees may speak with any level of management
+- No retaliation for raising concerns
+- Anonymous suggestion box available
+- Quarterly all-hands meetings for feedback
+- Regular pulse surveys conducted
+
+EXTERNAL RESOURCES:
+- Equal Employment Opportunity Commission (EEOC): 1-800-669-4000
+- Texas Workforce Commission: 1-800-939-6631
+- Department of Labor: 1-866-4-USWAGE
+- OSHA: 1-800-321-OSHA
+- Legal Aid: Available for qualifying employees
+
+CONTACT INFORMATION:
+HR Director: Lisa Rodriguez
+Email: hr@techstart.com
+Phone: (512) 555-0123
+Office: Building A, Room 105
+Hours: Monday-Friday, 8 AM - 5 PM CT
+
+Anonymous Hotline: 1-800-ETHICS-1
+Online Portal: ethics.techstart.com
+CEO Direct Line: sarah.johnson@techstart.com
+
+This handbook is subject to change at any time. Updates will be communicated via email and posted on the company intranet. Employees are responsible for staying current with all policies and procedures.
+
+Last Updated: January 1, 2024
+Next Review: January 1, 2025

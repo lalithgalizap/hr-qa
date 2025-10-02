@@ -1,0 +1,61 @@
+{
+  "hr_topics": {
+    "vacation": ["vacation", "time off", "pto", "leave", "holiday"],
+    "benefits": ["benefits", "insurance", "health", "dental", "401k", "retirement"],
+    "complaint": ["complaint", "report", "issue", "problem", "concern", "violation"],
+    "harassment": ["harassment", "discrimination", "hostile", "inappropriate"],
+    "performance": ["performance", "review", "evaluation", "feedback"],
+    "payroll": ["payroll", "salary", "pay", "wages", "compensation"],
+    "remote": ["remote", "work from home", "telecommute", "hybrid"],
+    "training": ["training", "development", "learning", "course"],
+    "termination": ["termination", "firing", "layoff", "resignation", "quit"]
+  },
+  "topic_info_requirements": {
+    "vacation": {
+      "required": ["request_type"],
+      "optional": ["dates", "duration", "reason"],
+      "questions": {
+        "request_type": "Are you looking to request vacation, check your balance, or understand the policy?",
+        "dates": "Do you have specific dates in mind for your vacation?",
+        "duration": "How long are you planning to be away?",
+        "reason": "Is this for a special occasion or personal time?"
+      }
+    },
+    "benefits": {
+      "required": ["benefit_type"],
+      "optional": ["enrollment_status", "family_situation"],
+      "questions": {
+        "benefit_type": "Which benefit are you interested in - health insurance, dental, vision, 401k, or something else?",
+        "enrollment_status": "Are you a new employee looking to enroll, or do you need to make changes?",
+        "family_situation": "Do you need coverage for dependents or just yourself?"
+      }
+    },
+    "complaint": {
+      "required": ["issue_type", "urgency"],
+      "optional": ["department", "previous_attempts"],
+      "questions": {
+        "issue_type": "What type of issue are you experiencing - harassment, discrimination, policy violation, or something else?",
+        "urgency": "Is this an urgent matter that needs immediate attention?",
+        "department": "Which department or team is this related to?",
+        "previous_attempts": "Have you tried addressing this issue before?"
+      }
+    }
+  },
+  "follow_up_questions": {
+    "vacation": [
+      "Would you like me to explain the approval process?",
+      "Do you have questions about vacation accrual or carryover?",
+      "Need help with anything else related to time off?"
+    ],
+    "benefits": [
+      "Would you like information about enrollment deadlines?",
+      "Do you need contact information for the benefits team?",
+      "Are there other benefits you'd like to know about?"
+    ],
+    "general": [
+      "Is there anything else I can help you with today?",
+      "Do you have other HR questions?",
+      "Would you like information about any other policies?"
+    ]
+  }
+}

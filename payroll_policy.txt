@@ -1,0 +1,327 @@
+TECHSTART SOLUTIONS PAYROLL POLICY
+
+Effective Date: January 1, 2024
+Policy Number: HR-007
+Last Updated: January 1, 2024
+
+===========================================
+PAYROLL SCHEDULE & PROCESSING
+===========================================
+
+PAY FREQUENCY:
+- Bi-weekly payroll (26 pay periods annually)
+- Pay dates: Every other Friday
+- Direct deposit: Required for all employees
+- Pay period: Sunday through Saturday (14 days)
+- Time submission deadline: Monday 9 AM following pay period end
+
+PAYROLL CALENDAR 2024:
+January: 12, 26
+February: 9, 23
+March: 8, 22
+April: 5, 19
+May: 3, 17, 31
+June: 14, 28
+July: 12, 26
+August: 9, 23
+September: 6, 20
+October: 4, 18
+November: 1, 15, 29
+December: 13, 27
+
+HOLIDAY PAY SCHEDULE:
+- If payday falls on holiday, pay processed previous business day
+- Holiday hours paid at regular rate for eligible employees
+- Overtime calculations exclude holiday pay hours
+
+TIME TRACKING:
+- System: BambooHR Time Tracking
+- Clock in/out: Required for non-exempt employees
+- Time approval: Manager approval required by Monday 9 AM
+- Corrections: Submit within 48 hours of error
+- Missed punches: Report to manager immediately
+
+===========================================
+COMPENSATION STRUCTURE
+===========================================
+
+SALARY RANGES BY POSITION:
+Software Developer I: $65,000 - $80,000
+Software Developer II: $80,000 - $100,000
+Senior Developer: $100,000 - $130,000
+Project Manager: $75,000 - $95,000
+QA Engineer: $60,000 - $75,000
+DevOps Engineer: $85,000 - $110,000
+UI/UX Designer: $70,000 - $90,000
+Business Analyst: $65,000 - $85,000
+Technical Writer: $55,000 - $70,000
+Customer Success Manager: $60,000 - $80,000
+
+HOURLY RATES (Contract/Part-time):
+Junior Developer: $30 - $40/hour
+Mid-level Developer: $45 - $60/hour
+Senior Developer: $65 - $85/hour
+Consultant: $75 - $125/hour
+Administrative Support: $18 - $25/hour
+
+PAY GRADES & PROGRESSION:
+Level 1 (Entry): 0-2 years experience
+Level 2 (Intermediate): 2-5 years experience
+Level 3 (Senior): 5-8 years experience
+Level 4 (Lead): 8+ years experience
+Level 5 (Principal): 10+ years, specialized expertise
+
+ANNUAL SALARY REVIEWS:
+- Review period: January annually
+- Merit increases: Typically 3-8% based on performance
+- Market adjustments: Conducted every 2 years
+- Promotion increases: 8-15% typical range
+- Cost of living adjustments: As determined by leadership
+
+===========================================
+OVERTIME & COMPENSATION
+===========================================
+
+OVERTIME ELIGIBILITY:
+Non-exempt employees: Eligible for overtime pay
+Exempt employees: Not eligible for overtime pay
+Classification: Determined by job duties and salary level
+Reclassification: Reviewed annually or upon role change
+
+OVERTIME CALCULATIONS:
+Rate: 1.5x regular hourly rate
+Threshold: Hours worked over 40 in workweek
+Workweek: Sunday 12:01 AM through Saturday 11:59 PM
+Double time: Not applicable (follows federal standards)
+
+OVERTIME AUTHORIZATION:
+- Pre-approval required from direct manager
+- Emergency overtime: Notify manager within 24 hours
+- Unauthorized overtime: Subject to disciplinary action
+- Overtime budget: Managed by department heads
+
+COMPENSATORY TIME (Exempt Employees):
+- Comp time available at manager discretion
+- Ratio: 1 hour comp time for 1 hour overtime worked
+- Usage: Must be used within 90 days
+- Approval: Manager approval required for both earning and using
+- Maximum bank: 40 hours
+
+===========================================
+DEDUCTIONS & WITHHOLDINGS
+===========================================
+
+MANDATORY DEDUCTIONS:
+Federal Income Tax: Based on W-4 withholding
+State Income Tax: Texas (no state income tax)
+Social Security: 6.2% of wages up to annual limit
+Medicare: 1.45% of all wages
+Additional Medicare: 0.9% on wages over $200,000
+
+VOLUNTARY DEDUCTIONS:
+Health Insurance Premiums: Employee portion
+Dental Insurance Premiums: Employee portion
+Vision Insurance Premiums: Employee portion
+401(k) Contributions: Employee elections
+Life Insurance Premiums: Supplemental coverage
+FSA Contributions: Healthcare and dependent care
+Parking Fees: $50/month for reserved spots
+Gym Membership: $50/month reimbursement
+
+GARNISHMENTS:
+Child Support: As ordered by court
+Tax Levies: IRS and state requirements
+Student Loans: Federal garnishment orders
+Creditor Garnishments: As legally required
+Processing: HR coordinates with payroll provider
+
+POST-TAX DEDUCTIONS:
+Roth 401(k) Contributions: After-tax retirement savings
+Disability Insurance: Employee-paid premiums
+Union Dues: Not applicable (non-union workplace)
+Charitable Contributions: United Way, other approved charities
+
+===========================================
+EXPENSE REIMBURSEMENT
+===========================================
+
+BUSINESS EXPENSES:
+Travel: Airfare, hotels, meals, ground transportation
+Mileage: $0.67 per mile (2024 IRS rate)
+Meals: Actual cost with receipts (reasonable amounts)
+Entertainment: Client entertainment with business purpose
+Office Supplies: Job-related supplies and equipment
+Professional Development: Training, conferences, certifications
+
+EXPENSE SUBMISSION:
+Platform: Expensify expense management system
+Deadline: Within 30 days of expense incurred
+Receipts: Required for all expenses over $25
+Approval: Manager approval required before reimbursement
+Reimbursement: Included in next payroll cycle
+
+TRAVEL POLICY:
+Airfare: Economy class, book in advance when possible
+Hotels: Mid-range business hotels, single occupancy
+Meals: $75/day maximum (breakfast $15, lunch $25, dinner $35)
+Ground Transportation: Reasonable costs, prefer rideshare/public transit
+Personal Vehicle: Mileage reimbursement at IRS rate
+
+CORPORATE CREDIT CARDS:
+Eligibility: Managers and frequent travelers
+Approval: CFO approval required
+Usage: Business expenses only
+Reconciliation: Monthly statement review required
+Personal Use: Prohibited, subject to disciplinary action
+
+===========================================
+PAYROLL CHANGES & UPDATES
+===========================================
+
+SALARY CHANGES:
+Effective Date: Beginning of pay period
+Notice: 2 weeks advance notice when possible
+Documentation: Signed change form required
+Approval: Manager and HR approval required
+Communication: Employee notification in writing
+
+DIRECT DEPOSIT CHANGES:
+New Accounts: Allow 1-2 pay periods for processing
+Bank Information: Routing and account numbers required
+Verification: Voided check or bank letter required
+Split Deposits: Up to 3 accounts allowed
+Changes: Submit by Wednesday before payday
+
+TAX WITHHOLDING CHANGES:
+Form W-4: Submit new form for federal changes
+State Withholding: Texas residents (no state tax)
+Additional Withholding: Flat dollar amounts allowed
+Effective Date: Next full pay period after submission
+IRS Updates: Automatic updates for tax table changes
+
+ADDRESS CHANGES:
+Notification: Update within 30 days of move
+Tax Implications: May affect state withholding
+Mailing Address: For tax documents and communications
+Emergency Contact: Update emergency contacts simultaneously
+
+===========================================
+PAYROLL INQUIRIES & CORRECTIONS
+===========================================
+
+PAYROLL QUESTIONS:
+Contact: payroll@techstart.com
+Phone: (512) 555-0130
+Response Time: Within 2 business days
+Office Hours: Monday-Friday, 8 AM - 5 PM CT
+
+PAY STUB ACCESS:
+Platform: ADP Workforce Now
+Login: Employee self-service portal
+Mobile App: ADP Mobile Solutions
+Historical Data: Available for current and prior years
+Year-end Documents: W-2s available by January 31
+
+PAYROLL ERRORS:
+Reporting: Notify payroll immediately upon discovery
+Corrections: Processed in next available payroll
+Overpayments: Repayment plan available if needed
+Underpayments: Corrected via manual check if urgent
+Documentation: All corrections documented in employee file
+
+FINAL PAYCHECKS:
+Voluntary Termination: Next regular payday
+Involuntary Termination: Within 6 days of termination
+Unused Vacation: Paid out at current rate
+Sick Leave: Not paid out (forfeited)
+Benefits Deductions: Pro-rated for partial month
+
+===========================================
+PAYROLL COMPLIANCE & REPORTING
+===========================================
+
+WAGE & HOUR COMPLIANCE:
+Fair Labor Standards Act (FLSA): Federal compliance
+State Regulations: Texas Labor Code compliance
+Minimum Wage: $7.25/hour federal minimum (company minimum $15/hour)
+Break Periods: 30-minute unpaid lunch for 6+ hour shifts
+Rest Periods: 15-minute paid breaks encouraged
+
+RECORD KEEPING:
+Time Records: Maintained for 3 years
+Pay Records: Maintained for 3 years
+Tax Records: Maintained for 4 years
+Personnel Files: Maintained per retention schedule
+Audit Trail: Complete documentation for all transactions
+
+YEAR-END PROCESSING:
+W-2 Preparation: Completed by January 31
+401(k) Reporting: 1099-R forms as applicable
+State Reporting: Quarterly wage reports
+Federal Reporting: 941 quarterly, 940 annual
+Benefits Reporting: ACA compliance reporting
+
+PAYROLL TAXES:
+Federal Deposits: Semi-weekly deposit schedule
+State Taxes: Not applicable in Texas
+Unemployment: FUTA and SUTA as required
+Workers' Compensation: Annual premium reconciliation
+Audit Compliance: Annual payroll tax audits
+
+===========================================
+SPECIAL CIRCUMSTANCES
+===========================================
+
+MILITARY LEAVE:
+Pay Continuation: Up to 2 weeks annually
+Differential Pay: Supplement military pay to regular salary
+Benefits Continuation: Health insurance maintained
+Reemployment Rights: Guaranteed under USERRA
+Notification: Provide orders as soon as received
+
+JURY DUTY:
+Pay Continuation: Full pay during service
+Jury Fee: Employee keeps jury compensation
+Documentation: Provide court summons/certificate
+Return to Work: Immediately upon release
+Extended Service: Unpaid leave if service exceeds 2 weeks
+
+WORKERS' COMPENSATION:
+Injury Reporting: Report within 24 hours
+Medical Treatment: Pre-authorized providers preferred
+Wage Replacement: 2/3 of average weekly wage
+Return to Work: Light duty available when possible
+Integration: Coordinates with short-term disability
+
+BEREAVEMENT PAY:
+Immediate Family: 5 days paid leave
+Extended Family: 3 days paid leave
+Documentation: Death certificate may be requested
+Additional Time: Unpaid leave or PTO available
+Travel Time: Included in bereavement allocation
+
+===========================================
+CONTACT INFORMATION
+===========================================
+
+Payroll Team:
+Email: payroll@techstart.com
+Phone: (512) 555-0130
+Manager: Jennifer Walsh (jennifer.walsh@techstart.com)
+
+ADP Support:
+Phone: 1-800-225-5237
+Website: workforcenow.adp.com
+Mobile App: ADP Mobile Solutions
+
+HR Department:
+Email: hr@techstart.com
+Phone: (512) 555-0123
+Director: Lisa Rodriguez (hr@techstart.com)
+
+Finance Department:
+Email: finance@techstart.com
+Phone: (512) 555-0140
+CFO: Robert Chen (robert.chen@techstart.com)
+
+This policy is subject to change based on legal requirements, company growth, and operational needs. All employees will be notified of policy changes via email and company intranet updates.
